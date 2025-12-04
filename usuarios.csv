@@ -1,0 +1,4 @@
+username,firstname,lastname,email,city,country,password,auth
+usuarioprueba04,Carlos,Perez,carlos.perez@example.com,Cali,CO,Prueba04!,manual
+usuarioprueba05,Ana,Gomez,ana.gomez@example.com,Cali,CO,Prueba05!,manual
+usuarioprueba06,Luis,Rodriguez,luis.rodriguez@example.com,Cali,CO,Prueba06!,manual
